@@ -22,6 +22,7 @@ export function renderHeader(activePage = '', config = {}) {
             <ul>
                 <li><a ${activePage === '' || activePage === 'blog' ? 'aria-current="page"' : ''} href="/">Blog</a></li>
                 <li><a ${activePage === 'projects' ? 'aria-current="page"' : ''} href="/projects">Projects</a></li>
+                <li><a ${activePage === 'collection' ? 'aria-current="page"' : ''} href="/collection">Collection</a></li>
                 <li><a ${activePage === 'links' ? 'aria-current="page"' : ''} href="/linksilike.html">Links</a></li>
                 <li><a href="${sponsorUrl}" target="_blank" rel="noopener noreferrer">Sponsor</a></li>
             </ul>

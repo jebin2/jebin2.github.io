@@ -5,5 +5,10 @@
     "projects": "/content/data/projects.json",
     "links": "/content/data/links.json",
     "blog_manifest": "/content/manifest.json",
-    "blog_base_url": "/content/"
+    "blog_base_url": "/content/",
+    "collection": {
+        "type": "bucket",
+        "repo": "jebin2/images",
+        "page_size": 32
+    }
 }

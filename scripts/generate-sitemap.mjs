@@ -20,10 +20,11 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://www.voidall.com';
 
 const STATIC_PAGES = [
-    { loc: '/',            file: 'index.html',      changefreq: 'weekly',  priority: '1.0' },
-    { loc: '/projects',    file: 'projects.html',   changefreq: 'weekly',  priority: '0.9' },
+    { loc: '/',            file: 'index.html',         changefreq: 'weekly',  priority: '1.0' },
+    { loc: '/projects',    file: 'projects.html',      changefreq: 'weekly',  priority: '0.9' },
+    { loc: '/collection',  file: 'collection.html',    changefreq: 'weekly',  priority: '0.8' },
     { loc: '/writing/',    file: 'writing/index.html', changefreq: 'weekly',  priority: '0.8' },
-    { loc: '/linksilike',  file: 'linksilike.html', changefreq: 'monthly', priority: '0.7' },
+    { loc: '/linksilike',  file: 'linksilike.html',    changefreq: 'monthly', priority: '0.7' },
 ];
 
 function xmlEscape(str) {
