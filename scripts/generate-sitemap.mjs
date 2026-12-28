@@ -17,7 +17,7 @@ import { dirname, join } from 'node:path';
 import { slugifyTitle } from '../js/utils.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const SITE = 'https://www.voidall.com';
+const SITE = 'https://jebin.dev';
 
 const STATIC_PAGES = [
     { loc: '/',            file: 'index.html',         changefreq: 'weekly',  priority: '1.0' },

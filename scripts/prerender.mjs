@@ -19,7 +19,7 @@ import { escapeHTML, slugifyTitle } from '../js/utils.js';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = join(ROOT, 'writing');
 const CONTENT = join(ROOT, 'content');
-const SITE = 'https://www.voidall.com';
+const SITE = 'https://jebin.dev';
 const DEFAULT_IMAGE = `${SITE}/assets/icons/android-chrome-512x512.png`;
 const MAX_DESCRIPTION = 160;
 

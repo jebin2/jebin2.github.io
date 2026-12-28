@@ -43,7 +43,7 @@ export function renderFooter() {
    Only helps crawlers that execute JS (Googlebot does). Social unfurlers
    read the raw HTML, so they still see writing/index.html's defaults —
    fixing that properly needs prerendered pages per post. */
-const SITE_URL = 'https://www.voidall.com';
+const SITE_URL = 'https://jebin.dev';
 
 function setAttr(selector, attr, value) {
     const el = document.querySelector(selector);

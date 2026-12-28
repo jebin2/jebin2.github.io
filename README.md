@@ -1,6 +1,6 @@
 # jebin2.github.io
 
-The site — **https://www.voidall.com**. Static, no framework, no bundler, no runtime
+The site — **https://jebin.dev**. Static, no framework, no bundler, no runtime
 dependencies. Plain HTML, one stylesheet, and native ES modules.
 
 Posts live in `content/` in this same repo, so writing and publishing are one push. Every
