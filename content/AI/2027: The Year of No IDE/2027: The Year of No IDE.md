@@ -18,7 +18,7 @@ Here's how that happened.
 
 I was at Zoho when I first came across OpenAI. Initially, I thought it was some kind of spyware and was genuinely scared to log in.
 
-Eventually, curiosity won. I asked GPT to create an AJAX module, and boom. Done in 5–10 seconds. Like ordering a cup of tea.
+Eventually, curiosity won. I asked GPT to create an AJAX module, and boom. Done in 5–10 seconds.
 
 Back then, even senior developers were giving juniors tasks to center a div. GPT struggled with it too. For a moment, we thought we had found our solution. Little did we know! 😂
 
