@@ -1,5 +1,7 @@
 # 2027: The Year of No IDE
 
+![A developer leaning back while AI agents do the work](header.jpg)
+
 In 2013, I built a calendar app in C. I proudly told my mom, "Give it any month and date, and it'll tell you the day!" She did, and it got it right.
 
 She pointed at the wall. "The church gives us that for free."
