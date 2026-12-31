@@ -6,7 +6,7 @@ She pointed at the wall. "The church gives us that for free."
 
 All that code, just to compete with a free church calendar. And I lost. 😂
 
-Back then, I typed every line myself. Today, I don't even have VS Code installed on my personal development machine.
+Back then, we typed every line ourselves. Today, I don't even have VS Code installed on my personal development machine.
 
 So I'm calling 2027 the Year of No IDE. Not a prediction, just my own story, told for fun. Your IDE is safe. 😂
 
@@ -50,7 +50,7 @@ My role is changing too. Less implementation, more system design, architecture r
 
 Here's a funny example: last week, a teammate and I were fixing an issue where a security tool was blocking a Python package that had a security issue. The solution? Remove one pinned version.
 
-We didn't even open the file. We just asked Claude to remove it.
+I didn't even open the file. I just asked Claude to remove it. We were both laughing about it. 😂
 
 A bunch of tokens spent to remove one line of code. And we didn't even think twice about it.
 
