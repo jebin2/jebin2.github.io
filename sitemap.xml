@@ -31,6 +31,12 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://jebin.dev/writing/2027-the-year-of-no-ide/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
         <loc>https://jebin.dev/writing/how-i-built-an-unlimited-access-ai-chatbot-api-on-a-free-vps/</loc>
         <lastmod>2026-05-31</lastmod>
         <changefreq>monthly</changefreq>
