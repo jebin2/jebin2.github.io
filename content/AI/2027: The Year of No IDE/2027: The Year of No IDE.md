@@ -48,7 +48,7 @@ I've gone as far as experimenting with an ESP32 to make this whole setup work. I
 
 My role is changing too. Less implementation, more system design, architecture reviews and getting agents to fix things.
 
-Here's a funny example: last week, a teammate and I were fixing an issue where Nexus was blocking a Python package. The solution? Remove one pinned version.
+Here's a funny example: last week, a teammate and I were fixing an issue where a security tool was blocking a Python package that had a security issue. The solution? Remove one pinned version.
 
 We didn't even open the file. We just asked Claude to remove it.
 
