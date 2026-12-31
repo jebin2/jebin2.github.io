@@ -52,7 +52,7 @@ Here's a funny example: last week, a teammate and I were fixing an issue where a
 
 I didn't even open the file. I just asked Claude to remove it. We were both laughing about it. 😂
 
-A bunch of tokens spent to remove one line of code. And we didn't even think twice about it.
+A bunch of tokens spent to remove one line of code. And I didn't even think twice about it.
 
 ## It's not just me
 
