@@ -1,6 +1,6 @@
 # 2027: The Year of No IDE
 
-In 2013, I built a calendar app in C. I proudly told my mom, "Ask it any date!" She did, and it got it right.
+In 2013, I built a calendar app in C. I proudly told my mom, "Give it any month and date, and it'll tell you the day!" She did, and it got it right.
 
 She pointed at the wall. "The church gives us that for free."
 
@@ -50,9 +50,9 @@ My role is changing too. Less implementation, more system design, architecture r
 
 Here's a funny example: last week, a teammate and I were fixing an issue where Nexus was blocking a Python package. The solution? Remove one pinned version.
 
-I didn't even open the file. I just asked Claude to remove it.
+We didn't even open the file. We just asked Claude to remove it.
 
-A bunch of tokens spent to remove one line of code. And I didn't even think twice about it.
+A bunch of tokens spent to remove one line of code. And we didn't even think twice about it.
 
 ## It's not just me
 
@@ -72,7 +72,7 @@ At some point, the bottleneck stopped being writing code and became everything a
 
 I don't think I need to understand every implementation line anymore. (Auth, payments and anything that deletes data? Those I still read.) I need to understand the business requirements, whether the architecture makes sense, and whether the application behaves as expected.
 
-That doesn't mean letting agents do whatever they want. If anything, I'm becoming stricter about architecture, because good architecture now helps the agents as much as it helps me.
+That doesn't mean letting agents do whatever they want. If anything, I'm becoming stricter about architecture, because good architecture now helps the agents as much as it helps us.
 
 Clear inputs, outputs and contracts mean an agent can work on one module with less context, fewer tokens and fewer unnecessary changes.
 
@@ -102,7 +102,7 @@ So I'm taking logging more seriously. The application should tell its execution 
 
 If that story doesn't match the architecture I expected, the agent goes back to fix it.
 
-Logs tell me what happened. Tests tell me it still works tomorrow. I need both, and I decide what the tests must prove.
+Logs tell us what happened. Tests tell us it still works tomorrow. We need both, and we decide what the tests must prove.
 
 That's why I built Scouter, my logging library. I'm thinking of reviving it to keep logging consistent across agents and MCP. Let's see how that goes!
 
