@@ -9,7 +9,7 @@
    Run: node scripts/prerender.mjs   (needs `npm i marked` — CI installs it)
    ============================================ */
 
-import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, existsSync, statSync } from 'node:fs';
+import { readFileSync, writeFileSync, copyFileSync, mkdirSync, rmSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { marked } from 'marked';
@@ -202,10 +202,20 @@ function main() {
 
         const html = marked.parse(rewritten);
         const description = extractDescription(stripped);
-        const image = extractFirstImage(stripped, assetBase);
 
         const dir = join(OUT_DIR, slug);
         mkdirSync(dir, { recursive: true });
+
+        // A preview.jpg (1200x630) beside the post becomes its social card. It is
+        // copied next to the page so its URL has no spaces or punctuation from
+        // the post title, which some unfurlers fail to fetch.
+        const previewFile = join(CONTENT, postDir(meta.path), 'preview.jpg');
+        const hasPreview = existsSync(previewFile);
+        if (hasPreview) copyFileSync(previewFile, join(dir, 'preview.jpg'));
+        else rmSync(join(dir, 'preview.jpg'), { force: true });
+        const image = hasPreview
+            ? `${SITE}/writing/${slug}/preview.jpg`
+            : extractFirstImage(stripped, assetBase);
         writeFileSync(join(dir, 'index.html'), renderPage({
             meta, slug, html, description, image, markdownUrl: mdUrl,
         }));

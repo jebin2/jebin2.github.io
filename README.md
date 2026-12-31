@@ -35,6 +35,9 @@ preview image, and the sitemap entry.
 Use plain relative paths — `![](header.png)`. The build rewrites them to `/content/…` when
 it renders the page. Absolute `https://` links are left alone.
 
+The first image is also the social preview. To use a different one, put a 1200×630
+`preview.jpg` in the post's folder.
+
 ---
 
 ## The build
