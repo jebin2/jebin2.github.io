@@ -64,8 +64,6 @@ A bunch of tokens spent to remove one line of code. And we didn't even think twi
 
 We're entering a weird era of programming. LLMs can generate code faster than we can read or review it. Even compilation time is becoming a bottleneck.
 
-Take a deep breath. 😂
-
 At some point, the bottleneck stopped being writing code and became everything around it.
 
 ## What does my 2027 look like?
